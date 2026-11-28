@@ -3,6 +3,13 @@
         "id": 1,
         "nimi": "Pannkoogid",
         "portsioonid": 4,
+        "kategooria": ["Hommikusöök", "Magustoit"],
+        "toitevaartus": {
+            "kalorid": 385,
+            "valgud": 12.6,
+            "rasvad": 16.1,
+            "süsivesikud": 47.4
+        },
         "koostisosad": [
             {"nimi": "piim", "kogus": 500, "ühik": "ml"},
             {"nimi": "jahu", "kogus": 200, "ühik": "g"},
@@ -23,6 +30,13 @@
         "id": 2,
         "nimi": "Praemunad",
         "portsioonid": 1,
+        "kategooria": ["Hommikusöök"],
+        "toitevaartus": {
+            "kalorid": 358,
+            "valgud": 19.1,
+            "rasvad": 30.4,
+            "süsivesikud": 1.1
+        },
         "koostisosad": [
             {"nimi": "muna", "kogus": 3, "ühik": "tk"},
             {"nimi": "või", "kogus": 20, "ühik": "g"},
@@ -40,6 +54,13 @@
        "id": 3,
         "nimi": "Omlett",
         "portsioonid": 1,
+       "kategooria": ["Hommikusöök"],
+        "toitevaartus": {
+            "kalorid": 456,
+            "valgud": 20.9,
+            "rasvad": 39.8,
+            "süsivesikud": 3.5
+        },
         "koostisosad": [
             {"nimi": "muna", "kogus": 3, "ühik": "tk"},
             {"nimi": "piim", "kogus": 50, "ühik": "ml"},
@@ -59,6 +80,13 @@
         "id": 4,
         "nimi": "Köögiviljasalat",
         "portsioonid": 2,
+        "kategooria": ["Lõunasöök"],
+        "toitevaartus": {
+            "kalorid": 174,
+            "valgud": 3.6,
+            "rasvad": 12.9,
+            "süsivesikud": 12.2
+        },
         "koostisosad": [
             {"nimi": "tomat", "kogus": 270, "ühik": "g"},
             {"nimi": "kurk", "kogus": 120, "ühik": "g"},
@@ -81,6 +109,13 @@
         "id": 5,
         "nimi": "Sõrnikud",
         "portsioonid": 2,
+        "kategooria": ["Hommikusöök", "Magustoit"],
+        "toitevaartus": {
+            "kalorid": 420,
+            "valgud": 26.7,
+            "rasvad": 22.4,
+            "süsivesikud": 27.8
+        },
         "koostisosad": [
             {"nimi": "kohupiim", "kogus": 250, "ühik": "g"},
             {"nimi": "muna", "kogus": 1, "ühik": "tk"},
@@ -102,6 +137,13 @@
         "id": 6,
         "nimi": "Pasta Bolognese",
         "portsioonid": 4,
+        "kategooria": ["Lõunasöök", "Õhtusöök"],
+        "toitevaartus": {
+            "kalorid": 566,
+            "valgud": 25.9,
+            "rasvad": 27.9,
+            "süsivesikud": 52.6
+        },
         "koostisosad": [
             {"nimi": "spagetid", "kogus": 250, "ühik": "g"},
             {"nimi": "hakkliha", "kogus": 400, "ühik": "g"},
@@ -130,6 +172,13 @@
         "id": 7,
         "nimi": "Makaronid hakklihaga",
         "portsioonid": 4,
+        "kategooria": ["Lõunasöök", "Õhtusöök"],
+        "toitevaartus": {
+            "kalorid": 762,
+            "valgud": 32.3,
+            "rasvad": 28.7,
+            "süsivesikud": 92.5
+        },
         "koostisosad": [
             {"nimi": "makaronid", "kogus": 500, "ühik": "g"},
             {"nimi": "hakkliha", "kogus": 400, "ühik": "g"},
@@ -154,6 +203,13 @@
         "id": 8,
         "nimi": "Kotletid kartulipüreega",
         "portsioonid": 3,
+        "kategooria": ["Õhtusöök"],
+        "toitevaartus": {
+            "kalorid": 582,
+            "valgud": 22.7,
+            "rasvad": 38.5,
+            "süsivesikud": 35.6 
+        },
         "koostisosad": [
             {"nimi": "hakkliha", "kogus": 300, "ühik": "g"},
             {"nimi": "sai", "kogus": 40, "ühik": "g"},
@@ -182,6 +238,13 @@
         "id": 9,
         "nimi": "Kartulivorm hakklihaga",
         "portsioonid": 4,
+        "kategooria": ["Lõunasöök", "Õhtusöök"],
+        "toitevaartus": {
+            "kalorid": 515,
+            "valgud": 20.4,
+            "rasvad": 38.3,
+            "süsivesikud": 21.3 
+        },
         "koostisosad": [
             {"nimi": "kartul", "kogus": 400, "ühik": "g"},
             {"nimi": "hakkliha", "kogus": 300, "ühik": "g"},
@@ -214,6 +277,13 @@
         "id": 10,
         "nimi": "Kanapilaff",
         "portsioonid": 5,
+        "kategooria": ["Õhtusöök"],
+        "toitevaartus": {
+            "kalorid": 653,
+            "valgud": 29.6,
+            "rasvad": 18.1,
+            "süsivesikud": 91.7 
+        },
         "koostisosad": [
             {"nimi": "kana", "kogus": 500, "ühik": "g"},
             {"nimi": "riis", "kogus": 500, "ühik": "g"},
@@ -240,6 +310,403 @@
             "Kontrolli, et kana oleks täielikult küpsenud.",
             "Sega plov ettevaatlikult läbi ja serveeri."
         ]
+    },
+    {
+        "id": 11,
+        "nimi": "Frikadellisupp",
+        "portsioonid": 5,
+        "kategooria": ["Lõunasöök"],
+        "toitevaartus": {
+            "kalorid": 289,
+            "valgud": 15.4,
+            "rasvad": 14.2,
+            "süsivesikud": 24.6 
+        },
+        "koostisosad": [
+            {"nimi": "hakkliha", "kogus": 400, "ühik": "g"},
+            {"nimi": "vesi", "kogus": 1500, "ühik": "ml"},
+            {"nimi": "kartul", "kogus": 300, "ühik": "g"},
+            {"nimi": "porgand", "kogus": 150, "ühik": "g"},
+            {"nimi": "sibul", "kogus": 150, "ühik": "g"},
+            {"nimi": "taimeõli", "kogus": 1, "ühik": "spl"},
+            {"nimi": "sool", "kogus": 1, "ühik": "tl"},
+            {"nimi": "must pipar", "kogus": 0.5, "ühik": "tl"},
+            {"nimi": "till", "kogus": 5, "ühik": "g"},
+            {"nimi": "petersell", "kogus": 5, "ühik": "g"},
+            {"nimi": "roheline sibul", "kogus": 5, "ühik": "g"}
+        ],
+        "valmistamine": [
+            "Koori kartulid, porgandid ja sibul.",
+            "Lõika kartulid väikesteks kuubikuteks.",
+            "Haki sibul ja riivi porgandid.",
+            "Kuumuta pannil taimeõli ning prae sibulat ja porgandit 5–7 minutit.",
+            "Maitsesta hakkliha soola ja pipraga ning sega korralikult.",
+            "Vormi hakklihast väikesed frikadellid.",
+            "Vala vesi potti ja lase keema.",
+            "Lisa frikadellid ja kartulid ning keeda umbes 8 minutit.",
+            "Lisa praetud sibul ja porgand ning keeda, kuni kartulid ja frikadellid on küpsed.",
+            "Haki till, petersell ja roheline sibul.",
+            "Lase supil kaane all umbes 10 minutit seista.",
+            "Serveeri supp värske maitserohelisega."
+        ]
+    },
+    {
+        "id": 12,
+        "nimi": "New York juustukook",
+        "portsioonid": 10,
+        "kategooria": ["Magustoit"],
+        "toitevaartus": {
+            "kalorid": 512,
+            "valgud": 8.1,
+            "rasvad": 35.6,
+            "süsivesikud": 39.8 
+        },
+        "koostisosad": [
+            {"nimi": "mureküpsised", "kogus": 300, "ühik": "g"},
+            {"nimi": "või", "kogus": 100, "ühik": "g"},
+            {"nimi": "toorjuust", "kogus": 600, "ühik": "g"},
+            {"nimi": "suhkur", "kogus": 150, "ühik": "g"},
+            {"nimi": "muna", "kogus": 3, "ühik": "tk"},
+            {"nimi": "vahukoor", "kogus": 200, "ühik": "ml"}
+        ],
+        "valmistamine": [
+            "Võta toorjuust, munad, või ja vahukoor külmkapist välja umbes 30 minutit enne valmistamist.",
+            "Purusta küpsised peeneks puruks.",
+            "Sega küpsisepuru pehme võiga ühtlaseks massiks.",
+            "Suru küpsisesegu lahtikäiva koogivormi põhja.",
+            "Küpseta põhja 180 kraadi juures umbes 5–10 minutit ja lase jahtuda.",
+            "Sega toorjuust suhkruga ühtlaseks massiks, kuid ära vahusta.",
+            "Lisa munad ükshaaval, segades iga muna järel ettevaatlikult.",
+            "Lisa vahukoor ja sega kõik ühtlaseks.",
+            "Vala täidis küpsisepõhjale ja silu pind.",
+            "Küpseta juustukooki 200 kraadi juures 10 minutit.",
+            "Alanda temperatuur 110 kraadini ja küpseta veel umbes 60 minutit.",
+            "Lülita ahi välja ja jäta kook 40–60 minutiks suletud ahju jahtuma.",
+            "Ava ahjuuks veidi ja lase koogil veel 30 minutit jahtuda.",
+            "Võta kook ahjust välja ja lase umbes tund aega toatemperatuuril jahtuda.",
+            "Aseta juustukook vähemalt 6–8 tunniks külmkappi.",
+            "Lõika kook tükkideks ja serveeri."
+        ]
+    },
+    {
+        "id": 13,
+        "nimi": "Pasta Carbonara",
+        "portsioonid": 4,
+        "kategooria": ["Lõunasöök", "Õhtusöök"],
+        "toitevaartus": {
+            "kalorid": 648,
+            "valgud": 24.8,
+            "rasvad": 28.9,
+            "süsivesikud": 69.7 
+        },
+        "koostisosad": [
+            {"nimi": "spagetid", "kogus": 200, "ühik": "g"},
+            {"nimi": "peekon", "kogus": 150, "ühik": "g"},
+            {"nimi": "vahukoor", "kogus": 150, "ühik": "ml"},
+            {"nimi": "parmesan", "kogus": 50, "ühik": "g"},
+            {"nimi": "munakollane", "kogus": 3, "ühik": "tk"},
+            {"nimi": "küüslauk", "kogus": 3, "ühik": "küünt"},
+            {"nimi": "taimeõli", "kogus": 1, "ühik": "spl"},
+            {"nimi": "sool", "kogus": 0.5, "ühik": "tl"},
+            {"nimi": "must pipar", "kogus": 0.5, "ühik": "tl"}
+        ],
+        "valmistamine": [
+            "Lõika peekon väikesteks ribadeks.",
+            "Koori küüslauk ja haki peeneks.",
+            "Kuumuta pannil taimeõli ning prae küüslauku kergelt.",
+            "Lisa peekon ja prae kuldpruuniks.",
+            "Riivi parmesan peene riiviga.",
+            "Pane munakollased kaussi ning lisa sool ja must pipar.",
+            "Klopi munakollased ühtlaseks.",
+            "Lisa vahukoor ja riivitud parmesan ning sega korralikult.",
+            "Keeda spagetid soolaga maitsestatud vees vastavalt pakendi juhistele.",
+            "Kurna spagetid ja tõsta need sügavale pannile.",
+            "Võta pann tulelt ning lisa kuumadele spagettidele munakollase-koorekaste.",
+            "Sega kiiresti, kuni kaste muutub ühtlaseks.",
+            "Lisa praetud peekon ja sega uuesti.",
+            "Serveeri pasta kohe soojalt."
+        ]
+    },
+    {
+        "id": 14,
+        "nimi": "Kartulipannkoogid juustuga",
+        "portsioonid": 4,
+        "kategooria": ["Hommikusöök"],
+        "toitevaartus": {
+            "kalorid": 436,
+            "valgud": 13.5,
+            "rasvad": 19.4,
+            "süsivesikud": 50.8 
+        },
+        "koostisosad": [
+            {"nimi": "kartul", "kogus": 500, "ühik": "g"},
+            {"nimi": "brõnsa", "kogus": 120, "ühik": "g"},
+            {"nimi": "jahu", "kogus": 140, "ühik": "g"},
+            {"nimi": "muna", "kogus": 1, "ühik": "tk"},
+            {"nimi": "piim", "kogus": 100, "ühik": "ml"},
+            {"nimi": "roheline sibul", "kogus": 2, "ühik": "kimpu"},
+            {"nimi": "petersell", "kogus": 1, "ühik": "kimp"},
+            {"nimi": "küüslauk", "kogus": 1, "ühik": "küüs"},
+            {"nimi": "küpsetuspulber", "kogus": 0.67, "ühik": "tl"},
+            {"nimi": "sool", "kogus": 0.5, "ühik": "tl"},
+            {"nimi": "must pipar", "kogus": 1, "ühik": "näputäis"},
+            {"nimi": "taimeõli", "kogus": 2, "ühik": "spl"}
+        ],
+        "valmistamine": [
+            "Koori kartulid ja keeda need pehmeks.",
+            "Lase kartulitel jahtuda ning riivi jämeda riiviga.",
+            "Pese roheline sibul ja petersell ning haki peeneks.",
+            "Koori küüslauk ja purusta see.",
+            "Sõelu jahu kaussi ning lisa sool ja küpsetuspulber.",
+            "Lisa muna ja sega korralikult.",
+            "Vala juurde piim ning sega ühtlaseks tainaks.",
+            "Lisa must pipar, roheline sibul, murendatud brõnsa ja küüslauk.",
+            "Lisa riivitud kartulid ning sega ettevaatlikult.",
+            "Lisa hakitud petersell ja sega uuesti.",
+            "Kuumuta pannil taimeõli.",
+            "Tõsta pannile supilusikatäie kaupa tainast ning vajuta pannkoogid veidi lapikuks.",
+            "Prae pannkooke keskmisel kuumusel mõlemalt poolt umbes 3–4 minutit.",
+            "Serveeri kartulipannkoogid soojalt."
+        ]
+    },
+    {
+        "id": 15,
+        "nimi": "Kuumad juustuvõileivad",
+        "portsioonid": 3,
+        "kategooria": ["Hommikusöök"],
+        "toitevaartus": {
+            "kalorid": 378,
+            "valgud": 14.2,
+            "rasvad": 18.7,
+            "süsivesikud": 36.5 
+        },
+        "koostisosad": [
+            {"nimi": "baguette", "kogus": 250, "ühik": "g"},
+            {"nimi": "juust", "kogus": 150, "ühik": "g"},
+            {"nimi": "tomat", "kogus": 150, "ühik": "g"},
+            {"nimi": "või", "kogus": 50, "ühik": "g"},
+            {"nimi": "küüslauk", "kogus": 1, "ühik": "küüs"},
+            {"nimi": "petersell", "kogus": 2, "ühik": "oksakest"}
+        ],
+        "valmistamine": [
+            "Pese tomatid ja petersell.",
+            "Lõika tomatid väikesteks kuubikuteks.",
+            "Riivi juust jämeda riiviga.",
+            "Koori küüslauk ja haki peeneks.",
+            "Haki petersell väikesteks tükkideks.",
+            "Lõika baguette viiludeks.",
+            "Sulata või ning sega küüslaugu ja peterselliga.",
+            "Kuumuta ahi 200 kraadini.",
+            "Aseta saiaviilud ahjuplaadile.",
+            "Määri saiaviiludele küüslauguvõid.",
+            "Lisa igale viilule tükeldatud tomatid.",
+            "Puista peale riivitud juust.",
+            "Küpseta ahjus umbes 5 minutit, kuni juust on sulanud.",
+            "Serveeri võileivad kohe soojalt."
+        ]
+    },
+    {
+        "id": 16,
+        "nimi": "Seene-kreemsupp",
+        "portsioonid": 5,
+        "kategooria": ["Lõunasöök"],
+        "toitevaartus": {
+            "kalorid": 247,
+            "valgud": 6.8,
+            "rasvad": 16.1,
+            "süsivesikud": 18.9 
+        },
+        "koostisosad": [
+            {"nimi": "kartul", "kogus": 500, "ühik": "g"},
+            {"nimi": "vesi", "kogus": 600, "ühik": "ml"},
+            {"nimi": "šampinjonid", "kogus": 250, "ühik": "g"},
+            {"nimi": "sibul", "kogus": 150, "ühik": "g"},
+            {"nimi": "rõõsk koor", "kogus": 200, "ühik": "g"},
+            {"nimi": "taimeõli", "kogus": 1, "ühik": "spl"},
+            {"nimi": "sool", "kogus": 1, "ühik": "tl"}
+        ],
+        "valmistamine": [
+            "Koori sibul ja haki peeneks.",
+            "Kuumuta pannil taimeõli ja prae sibulat umbes 5 minutit.",
+            "Puhasta šampinjonid ja lõika väikesteks tükkideks.",
+            "Jäta mõned õhukesed seeneviilud kaunistamiseks kõrvale.",
+            "Lisa ülejäänud seened pannile ja prae umbes 8–10 minutit.",
+            "Koori kartulid ja lõika väikesteks tükkideks.",
+            "Lase potis vesi keema, lisa kartulid ja sool.",
+            "Keeda kartuleid umbes 10 minutit, kuni need on pehmed.",
+            "Lisa potti praetud seened ja sibul ning keeda veel 5 minutit.",
+            "Tõsta pott tulelt ja püreesta supp saumikseriga.",
+            "Lisa rõõsk koor ja sega korralikult läbi.",
+            "Kuumuta supp uuesti keemiseni, pidevalt segades.",
+            "Prae kõrvale pandud seeneviilud kergelt pannil.",
+            "Serveeri supp seeneviiludega kaunistatult."
+        ]
+    },
+    {
+        "id": 17,
+        "nimi": "Kana-enchiladad",
+        "portsioonid": 4,
+        "kategooria": ["Õhtusöök", "Lõunasöök"],
+        "toitevaartus": {
+            "kalorid": 534,
+            "valgud": 31.6,
+            "rasvad": 24.5,
+            "süsivesikud": 45.3 
+        },
+        "koostisosad": [
+            {"nimi": "tortiljad", "kogus": 4, "ühik": "tk"},
+            {"nimi": "sibul", "kogus": 1, "ühik": "tk"},
+            {"nimi": "küüslauk", "kogus": 4, "ühik": "küünt"},
+            {"nimi": "tšillipipar", "kogus": 1, "ühik": "tk"},
+            {"nimi": "purustatud tomatid", "kogus": 400, "ühik": "ml"},
+            {"nimi": "suhkur", "kogus": 2, "ühik": "tl"},
+            {"nimi": "kanahakkliha", "kogus": 500, "ühik": "g"},
+            {"nimi": "jahvatatud tšilli", "kogus": 1, "ühik": "näputäis"},
+            {"nimi": "vürtsköömned", "kogus": 1, "ühik": "tl"},
+            {"nimi": "pune", "kogus": 1, "ühik": "tl"},
+            {"nimi": "koriander", "kogus": 1, "ühik": "tl"},
+            {"nimi": "juust", "kogus": 300, "ühik": "g"},
+            {"nimi": "oliiviõli", "kogus": 2, "ühik": "spl"},
+            {"nimi": "sool", "kogus": 0.5, "ühik": "tl"},
+            {"nimi": "must pipar", "kogus": 0.5, "ühik": "tl"}
+        ],
+        "valmistamine": [
+            "Koori sibul ja küüslauk ning lõika väiksemateks tükkideks.",
+            "Puhasta tšillipipar ja eemalda seemned.",
+            "Purusta sibul, küüslauk ja tšillipipar blenderis.",
+            "Kuumuta pannil veidi oliiviõli ja prae köögiviljasegu.",
+            "Lisa purustatud tomatid, suhkur ja sool.",
+            "Keeda kastet madalal kuumusel mõned minutid.",
+            "Kuumuta teisel pannil ülejäänud oliiviõli.",
+            "Lisa kanahakkliha ja prae, kuni liha on täielikult küpsenud.",
+            "Maitsesta liha soola, pipra, pune, vürtsköömnete ja koriandriga.",
+            "Riivi juust.",
+            "Aseta igale tortiljale kanahakkliha ja veidi juustu.",
+            "Keera tortiljad rulli.",
+            "Vala pool tomatikastmest ahjuvormi põhja.",
+            "Aseta täidetud tortiljad vormi.",
+            "Vala peale ülejäänud tomatikaste ja puista üle juustuga.",
+            "Küpseta 180 kraadi juures umbes 20 minutit.",
+            "Serveeri enchiladad soojalt."
+        ]
+    },
+    {
+        "id": 18,
+        "nimi": "Puuviljasalat",
+        "portsioonid": 4,
+        "kategooria": ["Hommikusöök", "Magustoit"],
+        "toitevaartus": {
+            "kalorid": 182,
+            "valgud": 2.1,
+            "rasvad": 0.8,
+            "süsivesikud": 42.7 
+        },
+        "koostisosad": [
+            {"nimi": "õun", "kogus": 150, "ühik": "g"},
+            {"nimi": "pirn", "kogus": 150, "ühik": "g"},
+            {"nimi": "banaan", "kogus": 150, "ühik": "g"},
+            {"nimi": "kiivi", "kogus": 150, "ühik": "g"},
+            {"nimi": "mandariin", "kogus": 150, "ühik": "g"},
+            {"nimi": "granaatõun", "kogus": 100, "ühik": "g"},
+            {"nimi": "maitsestamata jogurt", "kogus": 250, "ühik": "g"}
+        ],
+        "valmistamine": [
+            "Pese kõik puuviljad hoolikalt.",
+            "Koori granaatõun ja eemalda seemned.",
+            "Pane granaatõunaseemned suurde kaussi.",
+            "Lõika õunad ja pirnid väikesteks kuubikuteks.",
+            "Koori kiivid ja lõika kuubikuteks.",
+            "Koori mandariinid ja eralda viilud.",
+            "Lõika mandariiniviilud väiksemateks tükkideks.",
+            "Koori banaanid ja lõika väikesteks tükkideks.",
+            "Lisa kõik puuviljad kaussi.",
+            "Sega puuviljad ettevaatlikult läbi.",
+            "Tõsta osa puuviljadest serveerimiskaussi.",
+            "Lisa peale maitsestamata jogurt.",
+            "Lisa veel üks kiht puuvilju ja jogurtit.",
+            "Kaunista salat puuviljatükkidega ja serveeri kohe."
+        ]
+    },
+    {
+        "id": 19,
+        "nimi": "Mustika-tiramisu",
+        "portsioonid": 5,
+        "kategooria": ["Magustoit"],
+        "toitevaartus": {
+            "kalorid": 418,
+            "valgud": 7.2,
+            "rasvad": 24.1,
+            "süsivesikud": 43.6 
+        },
+        "koostisosad": [
+            {"nimi": "mustikad", "kogus": 300, "ühik": "g"},
+            {"nimi": "suhkur", "kogus": 100, "ühik": "g"},
+            {"nimi": "mascarpone", "kogus": 200, "ühik": "g"},
+            {"nimi": "Savoiardi küpsised", "kogus": 12, "ühik": "tk"},
+            {"nimi": "vahukoor", "kogus": 200, "ühik": "g"}
+        ],
+        "valmistamine": [
+            "Pese mustikad ja eemalda vajadusel varred.",
+            "Purusta mustikad blenderiga ühtlaseks püreeks.",
+            "Vala mustikapüree väikesesse potti.",
+            "Lisa 20 g suhkrut ja kuumuta madalal kuumusel.",
+            "Keeda mustikapüreed umbes 3–5 minutit.",
+            "Tõsta püree jahtuma ja jäta veidi kaunistamiseks kõrvale.",
+            "Pane mascarpone kaussi ja lisa ülejäänud 80 g suhkrut.",
+            "Sega mascarpone ja suhkur ühtlaseks massiks.",
+            "Vahusta külm vahukoor pehmeks vahuks.",
+            "Sega vahukoor ettevaatlikult mascarponekreemiga.",
+            "Pane serveerimisklaasi põhja veidi mustikapüreed.",
+            "Murra Savoiardi küpsised väiksemateks tükkideks.",
+            "Aseta küpsisetükid mustikapüree peale.",
+            "Lisa kiht mascarponekreemi.",
+            "Korda kihte, kuni kõik koostisosad on kasutatud.",
+            "Pane magustoit vähemalt 1,5–2 tunniks külmkappi.",
+            "Kaunista tiramisu mustikapüree ja värskete mustikatega.",
+            "Serveeri jahutatult."
+        ]
+    },
+    {
+        "id": 20,
+        "nimi": "Kaeraküpsised",
+        "portsioonid": 5,
+        "kategooria": ["Magustoit"],
+        "toitevaartus": {
+            "kalorid": 391,
+            "valgud": 8.4,
+            "rasvad": 16.8,
+            "süsivesikud": 53.2
+        },
+        "koostisosad": [
+            {"nimi": "kaerahelbed", "kogus": 100, "ühik": "g"},
+            {"nimi": "või", "kogus": 100, "ühik": "g"},
+            {"nimi": "muna", "kogus": 1, "ühik": "tk"},
+            {"nimi": "suhkur", "kogus": 30, "ühik": "g"},
+            {"nimi": "pruun suhkur", "kogus": 40, "ühik": "g"},
+            {"nimi": "jahu", "kogus": 70, "ühik": "g"},
+            {"nimi": "küpsetuspulber", "kogus": 1, "ühik": "tl"},
+            {"nimi": "kaneel", "kogus": 1, "ühik": "tl"},
+            {"nimi": "sool", "kogus": 1, "ühik": "näputäis"}
+        ],
+        "valmistamine": [
+            "Valmista kõik vajalikud koostisosad ette.",
+            "Sulata pannil 30 g võid.",
+            "Lisa kaerahelbed ja kuumuta neid pidevalt segades umbes 8–10 minutit.",
+            "Tõsta röstitud kaerahelbed jahtuma.",
+            "Sega kausis jahu, küpsetuspulber ja kaneel.",
+            "Löö muna teise kaussi.",
+            "Lisa tavaline suhkur, pruun suhkur ja sool.",
+            "Vahusta segu heledaks ja kohevaks.",
+            "Sulata ülejäänud 70 g võid ja lisa munasegule.",
+            "Sega munasegu jahuseguga ühtlaseks tainaks.",
+            "Lisa röstitud kaerahelbed ja sega korralikult.",
+            "Pane tainas umbes 2 tunniks külmkappi.",
+            "Kuumuta ahi 180 kraadini.",
+            "Vormi tainast väikesed ümmargused küpsised.",
+            "Aseta küpsised küpsetuspaberiga kaetud ahjuplaadile.",
+            "Küpseta umbes 20 minutit, kuni küpsised on kuldpruunid.",
+            "Lase küpsistel jahtuda ning serveeri."
+        ]
     }
+    
  ]
-
