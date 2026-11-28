@@ -22,3 +22,23 @@ Kotletid kartulipüreega – https://food.ru/recipes/252399-klassicheskie-kotlet
 Kartulivorm hakklihaga – https://food.ru/recipes/191148-zapekanka-s-farshem
 
 Kanaplov – https://food.ru/recipes/180361-plov-s-kuritsei-1691005669
+
+Frikadellisupp - https://art-lunch.ru/recipe/sup-s-frikadelkami_foto/
+
+New York juustukook - https://art-lunch.ru/recipe/cheesecake_new_york_foto/
+
+Pasta Carbonara - https://art-lunch.ru/recipe/pasta-karbonara_foto/ 
+
+Kartulipannkoogid juustuga - https://art-lunch.ru/recipe/kartofelnye-oladi-s-syrom_foto/
+
+Kuumad juustuvõileivad - https://art-lunch.ru/recipe/gorjachie-buterbrody-s-syrom_foto/
+
+Seene-kreemsupp - https://art-lunch.ru/recipe/gribnoj-krem-sup_foto/
+
+Kana-enchiladad - https://www.gastronom.ru/recipe/35201/enchiladas-s-kuricej
+
+Puuviljasalat - https://art-lunch.ru/recipe/fruktovyj-salat_foto/
+
+Mustika-tiramisu - https://art-lunch.ru/recipe/chernichnyj-tiramisu_foto/
+
+Kaeraküpsised - https://art-lunch.ru/recipe/ovsjanoe-pechene_foto/ 
