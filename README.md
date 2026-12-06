@@ -42,3 +42,6 @@ Puuviljasalat - https://art-lunch.ru/recipe/fruktovyj-salat_foto/
 Mustika-tiramisu - https://art-lunch.ru/recipe/chernichnyj-tiramisu_foto/
 
 Kaeraküpsised - https://art-lunch.ru/recipe/ovsjanoe-pechene_foto/ 
+
+
+Pildid - https://pixabay.com/ ja https://www.pexels.com/
