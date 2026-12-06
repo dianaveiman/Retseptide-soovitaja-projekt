@@ -642,7 +642,7 @@
             {"nimi": "mustikad", "kogus": 300, "ühik": "g"},
             {"nimi": "suhkur", "kogus": 100, "ühik": "g"},
             {"nimi": "mascarpone", "kogus": 200, "ühik": "g"},
-            {"nimi": "Savoiardi küpsised", "kogus": 12, "ühik": "tk"},
+            {"nimi": "savoiardi küpsised", "kogus": 12, "ühik": "tk"},
             {"nimi": "vahukoor", "kogus": 200, "ühik": "g"}
         ],
         "valmistamine": [
