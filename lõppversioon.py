@@ -33,18 +33,16 @@ FONT_TAVALINE = ("Arial", 11)
 
 KATEGOORIAD = ['Kõik', 'Hommikusöök', 'Lõunasöök', 'Õhtusöök', 'Magustoit']
 
-PILTIDE_KAUST = "pildid"
+KAUST = os.path.dirname(os.path.abspath(__file__))
+PILTIDE_KAUST = os.path.join(KAUST, "pildid")
 PILDI_SUURUS = (80, 80)
 DETAILSE_PILDI_SUURUS = (200, 200)
 
-def loe_retseptid(failinimi="Retseptid.json"):
-    """Loeb retseptid JSON-failist ja tagastab need listina.
-
-    Kui faili ei leitud, tagastab tühja listi."""
-
+def loe_retseptid(failinimi=os.path.join(KAUST, "Retseptid.json")):
     try:
         with open(failinimi, "r", encoding="utf-8") as fail:
-            return json.load(fail)
+            andmed = json.load(fail)
+            return andmed
     except FileNotFoundError:
         return []
 
