@@ -1,4 +1,4 @@
-"""Retsepti soovitaja (alfaversioon)
+"""Retsepti soovitaja (beetaversioon)
 
 Projekti teema: retseptide soovitaja, mis aitab kasutajal otsustada, mida süüa teha. 
 Kasutaja saab otsida retsepte või sisestada kodus olemasolevad toiduained, mille põhjal programm pakub sobivaid retsepte. 
@@ -41,7 +41,8 @@ FONT_TAVALINE = ("Arial", 11)
 
 KATEGOORIAD = ['Kõik', 'Hommikusöök', 'Lõunasöök', 'Õhtusöök', 'Magustoit']
 
-PILTIDE_KAUST = "pildid"
+BAAS_KAUST = os.path.dirname(os.path.abspath(__file__))
+PILTIDE_KAUST = os.path.join(BAAS_KAUST, "pildid")
 PILDI_SUURUS = (80, 80)
 DETAILSE_PILDI_SUURUS = (200, 200)
 
@@ -56,7 +57,7 @@ class RetseptiRakendus:
         self.root.geometry("700x700")
         self.root.configure(bg=TAUSTA_VÄRV)
 
-        self.retseptid = loe_retseptid("Retseptid.json")
+        self.retseptid = loe_retseptid(os.path.join(BAAS_KAUST, "Retseptid.json"))
 
         self.lubatud_puudu = 3
         self.valitud_koostisosad = {}
@@ -145,7 +146,7 @@ class RetseptiRakendus:
     
     def keri_retsepte(self, event):
         """Kerib retseptide nimekirja hiire või puuteplaadiga."""
-        self.vaadatav.yview_scroll(-event.delta, "units")
+        self.vaadatav.yview_scroll(int(-event.delta / 120), "units")
 
     def kustuta_placeholder(self, event):
         """Kustutab otsinguväljalt vihjeteksti "Otsi...", kui kasutaja sellele klõpsab."""
