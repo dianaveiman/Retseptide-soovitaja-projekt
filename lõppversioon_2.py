@@ -1,7 +1,8 @@
 """Retsepti soovitaja (beetaversioon)
 
 Projekti teema: retseptide soovitaja, mis aitab kasutajal otsustada, mida süüa teha. 
-Kasutaja saab otsida retsepte või sisestada kodus olemasolevad toiduained, mille põhjal programm pakub sobivaid retsepte. 
+Kasutaja saab otsida retsepte või sisestada kodus olemasolevad toiduained, mille põhjal 
+programm pakub sobivaid retsepte. 
 Programm näitab ka retseptide valmistamiseks vajalikke koostisosi ja valmistamisjuhiseid.
 
 Autorid: 
