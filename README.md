@@ -110,7 +110,7 @@ Projekti arendamisel kasutasime ChatGPT-d abivahendina. Tehisaru aitas meil pare
 
 Kasutasime ChatGPT abi peamiselt järgmistes tegevustes:
 
-1) Retseptide JSON-andmebaasi loomine ja täiendamine, sealhulgas koostisosade ja toidukategooriate lisamine. ChatGPT aitas ka mõnede koostisosade nimetusi eesti keelde tõlkida ning arvutada iga roa ligikaudse toiteväärtuse ühe portsjoni kohta: kalorid, valgud, rasvad ja süsivesikud.
+1) Retseptide andmete tõlkimine ja toiteväärtuse arvutamine. ChatGPT aitas tõlkida koostisosade nimetusi ning kõigi retseptide valmistamisjuhiseid eesti keelde. Lisaks aitas ChatGPT arvutada iga roa ligikaudse toiteväärtuse ühe portsjoni kohta, sealhulgas kalorite, valkude, rasvade ja süsivesikute koguse.
 2) Programmi funktsioonide arendamine ja selgitamine, eelkõige retseptide otsimine valitud koostisosade järgi, puuduvate koostisosade leidmine ning retseptide filtreerimine kategooriate alusel.
 3) Tkinteri graafilise kasutajaliidese täiustamine, näiteks retseptide loendi puuteplaadiga kerimise võimaluse lisamine.
 4) Programmeerimisvigade leidmine ja parandamine, näiteks failide importimise, f-sõnedes jutumärkide kasutamise ning programmi erinevates operatsioonisüsteemides töötamisega seotud probleemid.
