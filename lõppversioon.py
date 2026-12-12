@@ -1,21 +1,29 @@
 """Retsepti soovitaja (beetaversioon)
 
-Projekti teema: retseptide soovitaja, mis aitab kasutajal otsustada, mida süüa teha. 
-Kasutaja saab otsida retsepte või sisestada kodus olemasolevad toiduained, mille põhjal 
-programm pakub sobivaid retsepte. 
-Programm näitab ka retseptide valmistamiseks vajalikke koostisosi ja valmistamisjuhiseid.
+Programm aitab kasutajal leida sobivaid toite 20 retsepti hulgast.
+Retsepte saab otsida nime, toidukategooria ja kodus olemasolevate
+koostisosade järgi. Programm näitab puuduvaid koostisosi, retsepti
+valmistamisjuhendit, fotot ning ligikaudset toiteväärtust portsjoni kohta.
 
-Autorid: 
+Autorid: Naomi Maria Šamber ja Diana Veiman
+
+Failide seosed:
+1. lõppversioon.py: Tkinteri graafiline kasutajaliides.
+2. Retseptid.json: retseptide andmed, koostisosad ja toiteväärtus.
+3. retsepti_loogika.py: retseptide lugemine, otsimine ja filtreerimine.
+4. pildid/<id>.jpg: retseptide illustratsioonid.
 
 Kasutatud allikad: 
 1. https://docs.python.org/3/
 2. https://www.w3schools.com/python/default.asp
 3. https://www.geeksforgeeks.org/python/python-programming-language-tutorial/
 4. https://www.pythontutorial.net/tkinter/tkinter-command/
-5.
+5. Retseptide ja fotode allikad on koondatud projekti README-faili.
 ...
 
-Andmed loetakse failist Retseptid.json, mis peab asuma programmiga samas kaustas.
+Käivitamiseks on vaja Pythonit koos tkinteri ja Pillow teegiga.
+Andmefail ja pildikaust peavad asuma programmi käivituskohast
+leitavas projektikaustas (vt suhtelisi failiteid allpool).
 """
 
 import json
@@ -23,6 +31,7 @@ import tkinter as tk
 import os
 from PIL import Image, ImageOps, ImageTk
 
+# Abifunktsioonid imporditakse eraldi moodulist, et otsinguloogikat mitte dubleerida
 from retsepti_loogika import (
     loe_retseptid,
     leia_puuduvad_koostisosad,
@@ -31,7 +40,7 @@ from retsepti_loogika import (
     leia_toiteväärtus
 )
 
-
+# Kasutajaliidese värvide, fontide ja retseptipiltide seadistused
 TAUSTA_VÄRV = "#FFF5F3"
 KASTIDE_TAUST = "#BC827D"
 AKTSENT = "#E65555"
@@ -60,12 +69,14 @@ class RetseptiRakendus:
 
         self.retseptid = loe_retseptid(os.path.join(BAAS_KAUST, "Retseptid.json"))
 
-        self.lubatud_puudu = 3
+        self.lubatud_puudu = 5
         self.valitud_koostisosad = {}
         self.kategooria_valimine = tk.StringVar(value="Kõik")
         self.pildid = {}
         self.suured_pildid = {}
 
+        # Iga retsepti ID-ga seotud pilt talletatakse kahes suuruses
+        # Kui pildifail puudub, kuvatakse hiljem asendustekst
         for retsept in self.retseptid:
             tee = os.path.join(PILTIDE_KAUST, f"{retsept['id']}.jpg")
             try:
@@ -124,6 +135,7 @@ class RetseptiRakendus:
         kerimisriba_konteiner = tk.Frame(root, bg=TAUSTA_VÄRV)
         kerimisriba_konteiner.pack(fill="both", expand=True, padx=20, pady=(0, 20))
 
+        # Canvas ja sisemine Frame moodustavad keritava retseptikaartide ala
         self.vaadatav = tk.Canvas(kerimisriba_konteiner, bg=TAUSTA_VÄRV, highlightthickness=0)
         kerimisriba = tk.Scrollbar(kerimisriba_konteiner, orient="vertical", command=self.vaadatav.yview)
         self.keritav_kast = tk.Frame(self.vaadatav, bg=TAUSTA_VÄRV)
@@ -165,14 +177,16 @@ class RetseptiRakendus:
         
     def ava_koostisosade_aken(self):
         """Näitab või peidab koostisosade valiku paneeli.
-
         Esimesel avamisel luuakse paneel ning koostisosade ruudustik koos otsingunupuga."""
         
+        # Kui paneel on juba avatud, peidame selle ja säilitame valikud
         if self.paneel_nahtav:
             self.koostisosade_paneel.pack_forget()
             self.paneel_nahtav = False
             return
         
+        # Korduval avamisel näitame olemasolevat paneeli uuesti,
+        # et kasutaja varem märgitud koostisosad ei kaoks
         if self.koostisosade_paneel.winfo_children():
             self.koostisosade_paneel.pack(fill="x", padx=20, pady=(0, 10), before=self.vaadatav.master)
             self.paneel_nahtav = True
@@ -206,7 +220,7 @@ class RetseptiRakendus:
             self.ruudustik_raam.columnconfigure(veerg, weight=1, uniform="koostisosa")
 
         # Koostisosade kogumine JSON-failist
-
+        # Hulgaga eemaldame eri retseptides korduvad koostisosade nimed
         koostisosad = set()
 
         for retsept in self.retseptid:
@@ -282,6 +296,7 @@ class RetseptiRakendus:
     def filtreeri_koostisosi(self, event):
         """Otsib koostisosi nime järgi."""
 
+        # Suur- ja väiketähed ei mõjuta toiduaine otsingut
         otsitav = self.koostisosa_otsing.get().strip().lower()
 
         # Leiame kõik otsingutekstile vastavad koostisosad
@@ -312,7 +327,9 @@ class RetseptiRakendus:
         for nimi, muutuja in self.valitud_koostisosad.items():
             if muutuja.get():
                 valitud.add(nimi)
-
+        
+        # Rakendame filtreid järjest: nimi, kategooria, koostisosad.
+        # Iga järgnev filter kasutab eelmise tulemusi
         retseptid = self.retseptid
 
         # Otsime retsepte nime järgi
@@ -330,11 +347,15 @@ class RetseptiRakendus:
             retseptid = filtreeri_kategooria_järgi(
                 retseptid, kategooria
             )
-
+       
+        # Sõnastik seob retsepti ID puuduva toiduainete nimekirjaga,
+        # mida kuva_kaardid kasutab kaartidel lisainfo näitamiseks
         puuduvad_sõnastik = {}
 
         # Otsime retsepte valitud koostisosade järgi
         if valitud:
+            # Eraldi moodul järjestab soovitused puuduvate toodete arvu järgi
+            # ning välistab retseptid ilma ühegi kattuva koostisosata
             sobivad = otsi_retsepte(
                 retseptid, valitud, self.lubatud_puudu
             )
@@ -357,7 +378,8 @@ class RetseptiRakendus:
         self.kuva_kaardid(
             leitud_retseptid, puuduvad_sõnastik
         )
-
+    
+    # Uuendab kaardivaadet peale iga otsingut
     def kuva_kaardid(self, retseptid_list, puuduvad=None):
         """Kuvab antud retseptid klõpsatavate kaartidena."""
         if puuduvad is None:
@@ -370,10 +392,13 @@ class RetseptiRakendus:
             tk.Label(self.keritav_kast, text="Ühtegi retsepti ei leitud. Proovi filtreid muuta.", bg=TAUSTA_VÄRV, wraplength=400, fg="gray").pack(pady=20)
             return
         
+        # Iga retsept esitatakse eraldi klõpsatava kaardina
         for retsept in retseptid_list:
 
             klõpsatav_kast = tk.Frame(self.keritav_kast, bg=KASTIDE_TAUST, highlightbackground=AKTSENT, highlightthickness=1, cursor="hand2")
             klõpsatav_kast.pack(fill="x", pady=8, ipadx=5, ipady=5)
+            # Vaikimisi argumendiga r=retsept säilib just selle kaardi retsept
+            # ka siis, kui tsükkel on edasi liikunud
             klõpsatav_kast.bind("<Button-1>", lambda e, r=retsept: self.ava_detailaken(r))
 
             # Pealkiri + lühikirjeldus
@@ -460,6 +485,7 @@ class RetseptiRakendus:
         tekstikast.insert(tk.END, f"Portsjonid: {retsept['portsioonid']}\n" f"Kategooria: {kategooriad}\n\n", "tavaline")
 
         # Toiteväärtus
+        # Toiteväärtus on ligikaudne ja antud ühe portsjoni kohta
         toit = retsept['toitevaartus']
         tekstikast.insert(tk.END, 'Toiteväärtus (1 portsjon):\n', "pealkiri")
         tekstikast.insert(
@@ -487,7 +513,8 @@ class RetseptiRakendus:
                 tekstikast.insert(tk.END, f"{samm_nr}. {samm}\n", "tavaline")
         else:
             tekstikast.insert(tk.END, f"{juhised}\n", "tavaline")
-
+        
+        # Muudame tekstikasti ainult lugemiseks, et kasutaja ei muudaks retsepti
         tekstikast.config(state="disabled")
 
 
