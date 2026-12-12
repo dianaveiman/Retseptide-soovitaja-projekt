@@ -28,21 +28,15 @@ Rakendus sisaldab 20 retsepti. Iga retsepti kohta on esitatud koostisosad koos k
 
 Programmi koostamisel on kasutatud järgmisi tehnoloogiaid:
 
-1) Python – programmi põhikeel.
-2) Tkinter – graafilise kasutajaliidese loomine.
-3) JSON – retseptide andmete salvestamine ja lugemine.
-4) Pillow (PIL) – retseptipiltide avamine ja kuvamine.
-5) GitHub – projektifailide hoidmine ja koostöö.
+- Python – programmi põhikeel.
+- Tkinter – graafilise kasutajaliidese loomine.
+- JSON – retseptide andmete salvestamine ja lugemine.
+- Pillow (PIL) – retseptipiltide avamine ja kuvamine.
+- GitHub – projektifailide hoidmine ja koostöö.
 
 4. PROJEKTI FAILIDE ÜLESEHITUS
 
-lõppversioon.py 
-|
-retsepti_loogika.py
-|
-Retseptid.json
-|
-pildid/ 1.jpg; 2.jpg; ...; 20.jpg
+lõppversioon.py --> retsepti_loogika.py --> Retseptid.json --> pildid/ 1.jpg; 2.jpg; ...; 20.jpg
 
 **lõppversioon.py**
 
